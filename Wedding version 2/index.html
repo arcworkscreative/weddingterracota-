@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C &amp; J · Carlos Kevin &amp; Jamie Fae — Wedding Invitation</title>
+  <meta name="description" content="By the grace of God and the blessings of our beloved parents, Carlos Kevin Sedeño and Jamie Fae Flores invite you to their wedding on Tuesday, December 22, 2026 at 10:00 AM in Baguio City." />
+
+  <!-- Open Graph / Messenger & Facebook Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="C &amp; J · Carlos Kevin &amp; Jamie Fae Wedding" />
+  <meta property="og:title" content="C &amp; J · Carlos Kevin &amp; Jamie Fae — Wedding Invitation" />
+  <meta property="og:description" content="Tuesday, December 22, 2026 • 10:00 AM • The Baguio Cathedral &amp; Lafaayette Luxury Suites Baguio. Tap to open your invitation and RSVP." />
+  <meta property="og:image" content="/assets/photos/og1.png?v=2" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="C &amp; J · Carlos Kevin &amp; Jamie Fae — Wedding Invitation" />
+  <meta name="twitter:description" content="Tuesday, December 22, 2026 • 10:00 AM • Baguio City." />
+  <meta name="twitter:image" content="/assets/photos/og1.png?v=2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="locked">
+
+  <!-- Ambient Soft Peach, Terracotta & Slate Blue Background + Swaying Botanicals -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-peach-wash"></div>
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+
+    <!-- Animated Corner Floral Garlands -->
+    <div class="floral-corner floral-top-left" id="floral-top-left"></div>
+    <div class="floral-corner floral-top-right" id="floral-top-right"></div>
+    <div class="floral-corner floral-bottom-left" id="floral-bottom-left"></div>
+    <div class="floral-corner floral-bottom-right" id="floral-bottom-right"></div>
+
+    <!-- Floating Petals Container -->
+    <div id="petal-container" class="petal-container"></div>
+  </div>
+
+  <!-- Luxury Soft Peach & Terracotta Wax Seal Envelope Gate -->
+  <div id="envelope-gate" class="envelope-gate" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope for Carlos Kevin and Jamie Fae">
+    <div class="gate-editorial-stage">
+      <header class="gate-header">
+        <p class="gate-script">By the Grace of God</p>
+        <p class="gate-recipient">YOU ARE CORDIALLY INVITED TO THE NUPTIALS OF</p>
+        <h2 class="gate-headline">CARLOS KEVIN &amp; JAMIE FAE</h2>
+
+        <div class="gate-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamonds">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="gate-event-kicker">THE BAGUIO CATHEDRAL • BAGUIO CITY</p>
+        <p class="gate-event-date">TUESDAY • DECEMBER 22, 2026 • 10:00 AM</p>
+      </header>
+
+      <!-- Terracotta & Warm Peach Silk Envelope -->
+      <div class="envelope-scene">
+        <div class="velvet-envelope" id="velvet-envelope">
+          <div class="envelope-letter-peek" aria-hidden="true">
+            <span>Sedeño — Flores Nuptials</span>
+            <strong>Carlos Kevin &amp; Jamie Fae</strong>
+          </div>
+
+          <div class="envelope-back"></div>
+          <div class="envelope-flap-top"></div>
+          <div class="envelope-pocket"></div>
+
+          <button
+            id="open-invitation-btn"
+            class="wax-seal-btn"
+            type="button"
+            aria-label="Tap the wax seal to open Carlos Kevin and Jamie Fae's wedding invitation"
+          >
+            <span class="wax-seal-outer" aria-hidden="true">
+              <span class="wax-seal-inner">
+                <span class="wax-monogram">C&amp;J</span>
+              </span>
+            </span>
+            <span class="wax-tap-hint">Tap Seal to Open</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Audio Bar -->
+  <aside id="audio-bar" class="audio-bar hidden" aria-label="Background music controls">
+    <button id="music-toggle-btn" class="audio-btn" type="button">
+      <span id="music-status-text">Play Music</span>
+    </button>
+    <span class="track-pill">C &amp; J • Wedding Serenade</span>
+  </aside>
+
+  <main id="main-content" class="main-content">
+
+    <!-- 01. ELEGANT ARCHED INVITATION HERO -->
+    <section id="couple" class="section hero-section">
+      <div class="container narrow-container">
+        <div class="arched-invitation-card text-reveal" style="--stagger: 0.08s;">
+          <div class="arched-inner-frame">
+            <div class="monogram-crest text-reveal" style="--stagger: 0.14s;" aria-hidden="true">
+              <div class="crest-ring">
+                <span class="crest-c">C</span>
+                <span class="crest-j">J</span>
+              </div>
+            </div>
+
+            <p class="grace-intro text-reveal" style="--stagger: 0.2s;">
+              By the grace of God<br />
+              and the blessings of our beloved parents,<br />
+              <em>We,</em>
+            </p>
+
+            <h1 class="couple-script-names text-reveal" style="--stagger: 0.28s;">
+              <span class="name-line">Carlos Kevin</span>
+              <span class="ampersand-word">and</span>
+              <span class="name-line">Jamie Fae</span>
+            </h1>
+
+            <p class="full-surnames text-reveal" style="--stagger: 0.34s;">
+              SEDEÑO — FLORES NUPTIALS
+            </p>
+
+            <p class="invite-verb text-reveal" style="--stagger: 0.38s;">
+              invite you to our wedding on
+            </p>
+
+            <div class="ornate-rule" aria-hidden="true">
+              <span></span><i>✦</i><span></span>
+            </div>
+
+            <div class="date-lockup text-reveal" style="--stagger: 0.44s;">
+              <div class="date-month">DECEMBER</div>
+              <div class="date-middle-row">
+                <span class="date-side">TUESDAY</span>
+                <span class="date-day-num">22</span>
+                <span class="date-side">10:00 AM</span>
+              </div>
+              <div class="date-year">2026</div>
+            </div>
+
+            <div class="hero-venue-summary text-reveal" style="--stagger: 0.5s;">
+              <p class="primary-church-name">
+                The Baguio Cathedral and Diocesan<br />
+                Shrine of Our Lady of Atonement
+              </p>
+              <p class="reception-follows">
+                <em>Reception follows at</em><br />
+                <strong>Lafaayette Luxury Suites Baguio</strong>
+              </p>
+            </div>
+
+            <div class="hero-actions text-reveal" style="--stagger: 0.56s;">
+              <a href="#venue" class="btn-primary">Venues &amp; Map</a>
+              <a href="#rsvp" class="btn-ghost">Confirm RSVP</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUPLE 4-PHOTO SLIDING GALLERY (BEFORE 01 / COUNTING THE DAYS) -->
+    <section id="couple-gallery" class="section reveal">
+      <div class="container narrow-container">
+        <div class="section-header-center">
+          <span class="section-label text-reveal">Our Prenup Moments</span>
+          <h2 class="text-reveal">Carlos Kevin &amp; <em>Jamie Fae</em></h2>
+        </div>
+
+        <div class="couple-slider-frame text-reveal">
+          <div class="slideshow couple-slideshow" id="couple-slideshow" aria-label="Carlos Kevin and Jamie Fae prenup photo slideshow">
+            <div class="slides-track">
+              <div class="slide active">
+                <img
+                  data-candidates="assets/photos/couple-1.jpg,assets/photos/couple-1.jpeg,assets/photos/couple-1.png"
+                  src="assets/photos/couple-1.jpg"
+                  alt="Carlos Kevin and Jamie Fae Photo 1"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  data-candidates="assets/photos/couple-2.jpg,assets/photos/couple-2.jpeg,assets/photos/couple-2.png"
+                  src="assets/photos/couple-2.jpg"
+                  alt="Carlos Kevin and Jamie Fae Photo 2"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  data-candidates="assets/photos/couple-3.jpg,assets/photos/couple-3.jpeg,assets/photos/couple-3.png"
+                  src="assets/photos/couple-3.jpg"
+                  alt="Carlos Kevin and Jamie Fae Photo 3"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  data-candidates="assets/photos/couple-4.jpg,assets/photos/couple-4.jpeg,assets/photos/couple-4.png"
+                  src="assets/photos/couple-4.jpg"
+                  alt="Carlos Kevin and Jamie Fae Photo 4"
+                />
+              </div>
+            </div>
+
+            <button type="button" class="slide-btn prev-btn" id="couple-prev" aria-label="Previous couple photo">‹</button>
+            <button type="button" class="slide-btn next-btn" id="couple-next" aria-label="Next couple photo">›</button>
+            <div class="slide-dots" id="couple-dots" aria-label="Couple slideshow navigation"></div>
+            <span class="venue-photo-counter" id="couple-counter">1 / 4</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / COUNTING THE DAYS -->
+    <section id="countdown" class="section section-alt reveal">
+      <div class="container narrow-container countdown-center">
+        <span class="section-label text-reveal">01 / Counting the Days</span>
+        <h2 class="text-reveal">Until We Say <em>“I Do”</em></h2>
+        <p class="section-desc center-desc text-reveal">
+          Tuesday, December 22, 2026 at 10:00 AM • Baguio City, Philippines
+        </p>
+
+        <div class="countdown-grid text-reveal" id="countdown-timer" aria-live="polite">
+          <div class="time-box">
+            <span id="cd-days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="time-box">
+            <span id="cd-hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="time-box">
+            <span id="cd-minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="time-box">
+            <span id="cd-seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEDEÑO - FLORES NUPTIALS & WEDDING ENTOURAGE (AFTER 01 / COUNTING THE DAYS) -->
+    <section id="entourage" class="section reveal">
+      <div class="container">
+        <div class="entourage-sheet">
+          <div class="entourage-header text-reveal">
+            <h2 class="entourage-couple-script">Sedeño - Flores</h2>
+            <p class="nuptials-kicker">N U P T I A L S</p>
+            <p class="officiant-line">Solemnized by <strong>Very Rev. Berlynden B. Dao-Anis</strong></p>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <p class="entourage-sub-caption text-reveal">With the blessings of our beloved parents</p>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Groom's Parents</span>
+              <ul class="entourage-names">
+                <li>Carlos Kenn F. Sedeño</li>
+                <li>Lilia B. Sedeño</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Bride's Parents</span>
+              <ul class="entourage-names">
+                <li>Fernando T. Flores (+)</li>
+                <li>Jocelyn S. Flores</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <div class="entourage-group-heading text-reveal">
+            <span class="entourage-role">Principal Sponsors</span>
+            <p class="entourage-sub-caption">To guide and support us with wisdom and love</p>
+          </div>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <ul class="entourage-names">
+                <li>Engr. Rodolfo T. Flores</li>
+                <li>Mr. Rengarajan Krishnamoorthy</li>
+                <li>PCG RADM Jay Tristan T. Tarriela</li>
+                <li>PLTCOL Diosdado D. Manding (Ret)</li>
+                <li>Dr. Archimedes B. Bagnes</li>
+                <li>Dr. Carlo Felix H. Adraneda</li>
+                <li>Mr. Florante N. Deniña</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <ul class="entourage-names">
+                <li>Judge Pauline B. Salve</li>
+                <li>Mrs. Jennifer F. Lanzuela</li>
+                <li>Mrs. Ley P. Tarriela</li>
+                <li>Dra. Marjorie T. Valdez</li>
+                <li>Dra. Imelda F. Bagnes</li>
+                <li>Ms. Rachel Ann P. Vera</li>
+                <li>Mrs. Vina Sedeño - Deniña</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <p class="entourage-sub-caption text-reveal">To assist us in our needs</p>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Best Man</span>
+              <ul class="entourage-names">
+                <li>Carlos Jeremy S. Lozada</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Maid of Honor</span>
+              <ul class="entourage-names">
+                <li>Jona Lee S. Flores</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <p class="entourage-sub-caption text-reveal">Walking with us into our new chapter</p>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Groomsmen</span>
+              <ul class="entourage-names">
+                <li>Michael Vincent N. Abado</li>
+                <li>Giovanni C. Barela</li>
+                <li>Jhon Paul Cardenas</li>
+                <li>Francis Greg R. Marpuri</li>
+                <li>Mark Adrian R. Togores</li>
+                <li>Dwight P. Rull</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Bridesmaids</span>
+              <ul class="entourage-names">
+                <li>Lili Maevien S. Atas</li>
+                <li>Kris Tiffany S. Deniña</li>
+                <li>Verenna Faye S. Deniña</li>
+                <li>Michelle D. Dimas</li>
+                <li>Jamaica C. Flores</li>
+                <li>Lil Julibeth S. Lozada</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <div class="entourage-group-heading text-reveal">
+            <span class="entourage-role">Secondary Sponsors</span>
+            <p class="entourage-sub-caption">To guide, shelter and unite us</p>
+          </div>
+
+          <div class="entourage-triple-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To light our path<br />as we begin our new life</span>
+              <ul class="entourage-names">
+                <li>Jordie Den S. Segundo</li>
+                <li>Rabert Michelle R. Mesa</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To clothe us in unity,<br />protection, and devotion</span>
+              <ul class="entourage-names">
+                <li>Carlos Leandro IV B. Sedeño</li>
+                <li>Vanessa H. Villasenor</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To bind us together<br />in love and faithfulness</span>
+              <ul class="entourage-names">
+                <li>Jesam A. Guilet</li>
+                <li>Joana Fe V. Siapno</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <div class="entourage-triple-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To carry our<br />symbol of Love</span>
+              <ul class="entourage-names">
+                <li>Carlos Marcelo VI D. Sedeño</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To carry our<br />symbol of Faith</span>
+              <ul class="entourage-names">
+                <li>Alkenn Mateo S. Nazareno</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To carry our<br />symbol of Treasures</span>
+              <ul class="entourage-names">
+                <li>Jerome Jr S. Lozada</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <div class="entourage-single-center text-reveal">
+            <span class="entourage-role-small">To shower our path with flowers</span>
+            <ul class="entourage-names">
+              <li>Aaliyah May S. Atas</li>
+              <li>Krishna Jane S. Lozada</li>
+              <li>Lialie Francesca S. Nazareno</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / LOCATION & NAVIGATION -->
+    <section id="venue" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-label text-reveal">02 / Location &amp; Navigation</span>
+          <h2 class="text-reveal">Ceremony &amp; <em>Reception</em></h2>
+          <p class="section-desc center-desc text-reveal">
+            Browse the venue slideshow, scan the QR code with your phone camera, or tap <strong>View Map</strong> for direct Google Maps navigation.
+          </p>
+        </div>
+
+        <div class="venue-cards-grid">
+          <!-- Ceremony Card -->
+          <article class="venue-card text-reveal">
+            <div class="venue-slideshow-wrap">
+              <div class="slideshow venue-slideshow" id="church-slideshow" aria-label="The Baguio Cathedral photo slideshow">
+                <div class="slides-track">
+                  <div class="slide active">
+                    <img
+                      data-candidates="assets/photos/church-1.jpg,assets/photos/church-1.jpeg,assets/photos/church-1.png,assets/photos/church.jpg"
+                      src="assets/photos/church-1.jpg"
+                      alt="The Baguio Cathedral View 1"
+                    />
+                  </div>
+                  <div class="slide">
+                    <img
+                      data-candidates="assets/photos/church-2.jpg,assets/photos/church-2.jpeg,assets/photos/church-2.png,assets/photos/church.jpg"
+                      src="assets/photos/church-2.jpg"
+                      alt="The Baguio Cathedral View 2"
+                    />
+                  </div>
+                  <div class="slide">
+                    <img
+                      data-candidates="assets/photos/church-3.jpg,assets/photos/church-3.jpeg,assets/photos/church-3.png,assets/photos/church.jpg"
+                      src="assets/photos/church-3.jpg"
+                      alt="The Baguio Cathedral View 3"
+                    />
+                  </div>
+                </div>
+
+                <button type="button" class="slide-btn prev-btn" id="church-prev" aria-label="Previous church photo">‹</button>
+                <button type="button" class="slide-btn next-btn" id="church-next" aria-label="Next church photo">›</button>
+                <div class="slide-dots" id="church-dots" aria-label="Church slideshow navigation"></div>
+              </div>
+
+              <span class="venue-floating-tag">Ceremony • 10:00 AM</span>
+              <span class="venue-photo-counter" id="church-counter">1 / 3</span>
+            </div>
+
+            <div class="venue-card-body">
+              <h3>The Baguio Cathedral and Diocesan Shrine of Our Lady of Atonement</h3>
+              <p class="venue-address">Cathedral Loop, Baguio City, Benguet</p>
+              <p class="venue-note">
+                Please arrive by <strong>9:30 AM</strong> for seating prior to the solemn wedding ceremony at 10:00 AM.
+              </p>
+
+              <div class="venue-actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=The+Baguio+Cathedral+and+Diocesan+Shrine+of+Our+Lady+of+Atonement+Baguio+City"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary btn-full"
+                >
+                  View Map on Google Maps ↗
+                </a>
+              </div>
+
+              <div class="qr-box">
+                <img
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=2c3645&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DThe%2BBaguio%2BCathedral%2Band%2BDiocesan%2BShrine%2Bof%2BOur%2BLady%2Bof%2BAtonement%2BBaguio%2BCity"
+                  alt="QR Code for The Baguio Cathedral"
+                  width="108"
+                  height="108"
+                />
+                <div>
+                  <strong>Ceremony Location QR</strong>
+                  <p>Scan with your phone camera for instant turn-by-turn directions to the Cathedral.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reception Card -->
+          <article class="venue-card text-reveal">
+            <div class="venue-slideshow-wrap">
+              <div class="slideshow venue-slideshow" id="reception-slideshow" aria-label="Lafaayette Luxury Suites Baguio photo slideshow">
+                <div class="slides-track">
+                  <div class="slide active">
+                    <img
+                      data-candidates="assets/photos/reception-1.jpg,assets/photos/reception-1.jpeg,assets/photos/reception-1.png,assets/photos/reception.jpg"
+                      src="assets/photos/reception-1.jpg"
+                      alt="Lafaayette Luxury Suites Baguio View 1"
+                    />
+                  </div>
+                  <div class="slide">
+                    <img
+                      data-candidates="assets/photos/reception-2.jpg,assets/photos/reception-2.jpeg,assets/photos/reception-2.png,assets/photos/reception.jpg"
+                      src="assets/photos/reception-2.jpg"
+                      alt="Lafaayette Luxury Suites Baguio View 2"
+                    />
+                  </div>
+                  <div class="slide">
+                    <img
+                      data-candidates="assets/photos/reception-3.jpg,assets/photos/reception-3.jpeg,assets/photos/reception-3.png,assets/photos/reception.jpg"
+                      src="assets/photos/reception-3.jpg"
+                      alt="Lafaayette Luxury Suites Baguio View 3"
+                    />
+                  </div>
+                </div>
+
+                <button type="button" class="slide-btn prev-btn" id="reception-prev" aria-label="Previous reception photo">‹</button>
+                <button type="button" class="slide-btn next-btn" id="reception-next" aria-label="Next reception photo">›</button>
+                <div class="slide-dots" id="reception-dots" aria-label="Reception slideshow navigation"></div>
+              </div>
+
+              <span class="venue-floating-tag venue-tag-slate">Reception • Lunch Celebration</span>
+              <span class="venue-photo-counter" id="reception-counter">1 / 3</span>
+            </div>
+
+            <div class="venue-card-body">
+              <h3>Lafaayette Luxury Suites Baguio</h3>
+              <p class="venue-address">Military Cut-Off Road, Baguio City</p>
+              <p class="venue-note">
+                Following the ceremony, join us at <strong>Lafaayette Luxury Suites Baguio</strong> for our wedding banquet, toasts, and celebration.
+              </p>
+
+              <div class="venue-actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Lafaayette+Luxury+Suites+Baguio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary btn-slate btn-full"
+                >
+                  View Map on Google Maps ↗
+                </a>
+              </div>
+
+              <div class="qr-box">
+                <img
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=2c3645&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DLafaayette%2BLuxury%2BSuites%2BBaguio"
+                  alt="QR Code for Lafaayette Luxury Suites Baguio"
+                  width="108"
+                  height="108"
+                />
+                <div>
+                  <strong>Reception Location QR</strong>
+                  <p>Scan with your phone camera for direct navigation to Lafaayette Luxury Suites.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / ORDER OF EVENTS -->
+    <section id="timeline" class="section reveal">
+      <div class="container narrow-container">
+        <div class="section-header-center">
+          <span class="section-label text-reveal">03 / Order of Events</span>
+          <h2 class="text-reveal">Wedding <em>Timeline</em></h2>
+          <p class="section-desc center-desc text-reveal">
+            How our special day will unfold on Tuesday, December 22, 2026 in Baguio City.
+          </p>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-item text-reveal">
+            <div class="timeline-time">9:30 AM</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Guest Arrival &amp; Processional</h3>
+              <p>Welcome and seating at The Baguio Cathedral.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item text-reveal">
+            <div class="timeline-time">10:00 AM</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Wedding Ceremony</h3>
+              <p>Solemnized by Very Rev. Berlynden B. Dao-Anis.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item text-reveal">
+            <div class="timeline-time">11:30 AM</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Church Pictorial</h3>
+              <p>Portraits with our parents, principal &amp; secondary sponsors, and guests.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item text-reveal">
+            <div class="timeline-time">12:30 PM</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Cocktails &amp; Reception</h3>
+              <p>Arrival and refreshments at Lafaayette Luxury Suites Baguio.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item text-reveal">
+            <div class="timeline-time">1:00 PM</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Wedding Banquet &amp; Program</h3>
+              <p>Grand entrance, lunch reception, speeches, and joyful festivities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / DRESS CODE -->
+    <section id="attire" class="section section-alt reveal">
+      <div class="container narrow-container">
+        <div class="luxury-panel text-reveal">
+          <span class="section-label">04 / Dress Code</span>
+          <h2 class="script-section-title">Attire</h2>
+          <p class="panel-intro">
+            To honor your special role in our celebration, we kindly request formal attire in soft, neutral tones.
+          </p>
+
+          <!-- Principal Sponsors Attire Cards with Photo Slots -->
+          <div class="attire-columns">
+            <div class="attire-box">
+              <div class="attire-photo-slot">
+                <img
+                  data-candidates="assets/photos/dress-ninang.png,assets/photos/dress-ninang.jpg,assets/photos/dress-ninang.jpeg"
+                  src="assets/photos/dress-ninang.png"
+                  alt="Ninangs Formal Gown Inspiration"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+                <span class="slot-placeholder-label">Ninangs Attire Guide<br /><small>assets/photos/dress-ninang.png</small></span>
+              </div>
+              <span class="attire-role">Ninangs</span>
+              <p>Full-length gowns in <strong>terracotta</strong>, <strong>champagne</strong>, or <strong>dusty blue</strong>.</p>
+            </div>
+
+            <div class="attire-box">
+              <div class="attire-photo-slot">
+                <img
+                  data-candidates="assets/photos/dress-ninong.png,assets/photos/dress-ninong.jpg,assets/photos/dress-ninong.jpeg"
+                  src="assets/photos/dress-ninong.png"
+                  alt="Ninongs Formal Suit Inspiration"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+                <span class="slot-placeholder-label">Ninongs Attire Guide<br /><small>assets/photos/dress-ninong.png</small></span>
+              </div>
+              <span class="attire-role">Ninongs</span>
+              <p>Classic <strong>charcoal gray</strong>, <strong>midnight blue</strong>, or <strong>timeless black</strong> suits.</p>
+            </div>
+          </div>
+
+          <!-- Guests Attire Photo Slot + Color Swatches -->
+          <div class="guest-attire-block">
+            <p class="guest-attire-text">
+              <strong>Guests:</strong> We kindly suggest that our guests wear formal attire in <em>soft peach, warm tones, or slate blue</em>.
+            </p>
+
+            <div class="palette-grid" aria-label="Wedding color palette">
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-champagne" aria-hidden="true"></span>
+                <strong>Champagne</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-ochre" aria-hidden="true"></span>
+                <strong>Warm Ochre</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-amber" aria-hidden="true"></span>
+                <strong>Amber Gold</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-terracotta" aria-hidden="true"></span>
+                <strong>Terracotta</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-rust" aria-hidden="true"></span>
+                <strong>Burnt Rust</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-slate-blue" aria-hidden="true"></span>
+                <strong>Slate Blue</strong>
+              </div>
+            </div>
+
+            <div class="attire-photo-slot attire-photo-slot-wide">
+              <img
+                data-candidates="assets/photos/dress-guests.png,assets/photos/dress-guests.jpg,assets/photos/dress-guests.jpeg"
+                src="assets/photos/dress-guests.png"
+                alt="Guests Formal Attire Inspiration"
+                onerror="this.parentElement.classList.add('is-empty')"
+              />
+              <span class="slot-placeholder-label">Guests Attire Inspiration<br /><small>assets/photos/dress-guests.png</small></span>
+            </div>
+          </div>
+
+          <div class="luxury-callout">
+            <strong>Weather Note:</strong> We suggest structured fabrics and wraps or sleeves for comfort in the cool Baguio December weather. Kindly reserve white and ivory exclusively for the bride.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / CAPTURE THE MEMORIES + 06 / A NOTE ON GIFTS -->
+    <section id="snap-and-share" class="section reveal">
+      <div class="container">
+        <div class="venue-cards-grid">
+          <article class="luxury-panel panel-compact text-reveal">
+            <div>
+              <span class="section-label">05 / Capture the Memories</span>
+              <h2 class="script-section-title">Snap &amp; Share!</h2>
+              <p class="panel-body-text">
+                Help us document our special day by tagging us using our official wedding hashtag:
+              </p>
+              <div class="hashtag-pill">#CarlosKnewHisPerfectJam</div>
+            </div>
+
+            <div class="qr-feature-box">
+              <img
+                src="assets/photos/album-qr.png"
+                alt="Shared Wedding Album QR Code"
+                width="140"
+                height="140"
+                onerror="this.onerror=null;this.src='https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=2c3645&data=https%3A%2F%2Fwww.instagram.com%2Fexplore%2Ftags%2FCarlosKnewHisPerfectJam%2F';"
+              />
+              <span>Scan to Share Photos</span>
+            </div>
+          </article>
+
+          <article class="luxury-panel panel-compact text-reveal">
+            <div>
+              <span class="section-label">06 / A Note on Gifts</span>
+              <h2 class="script-section-title">Wedding Gifts</h2>
+              <p class="panel-body-text">
+                Your presence and prayers are the greatest gifts we could ask for. Should you wish to bless us further as we start our new chapter, a monetary gift would be warmly appreciated.
+              </p>
+            </div>
+
+            <div class="gift-icon-box" aria-hidden="true">
+              <div class="gift-icon-circle">
+                <svg viewBox="0 0 64 64" width="54" height="54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="10" y="28" width="44" height="26" rx="4" stroke="#8c3d23" stroke-width="2.5" fill="#fce6da"/>
+                  <rect x="7" y="20" width="50" height="8" rx="3" stroke="#8c3d23" stroke-width="2.5" fill="#f9cbb4"/>
+                  <line x1="32" y1="20" x2="32" y2="54" stroke="#c46a4a" stroke-width="2.5"/>
+                  <path d="M32 20C32 20 20 20 20 13.5C20 10.5 22.5 8.5 25.5 8.5C29.5 8.5 32 14.5 32 20Z" stroke="#8c3d23" stroke-width="2.5" stroke-linejoin="round" fill="#f9cbb4"/>
+                  <path d="M32 20C32 20 44 20 44 13.5C44 10.5 41.5 8.5 38.5 8.5C34.5 8.5 32 14.5 32 20Z" stroke="#8c3d23" stroke-width="2.5" stroke-linejoin="round" fill="#f9cbb4"/>
+                </svg>
+              </div>
+              <span>With Love &amp; Gratitude</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / RSVP & ATTENDANCE (AT THE BOTTOM) -->
+    <section id="rsvp" class="section section-alt reveal">
+      <div class="container narrow-container">
+
+        <div class="notes-grid text-reveal">
+          <article class="note-card">
+            <span class="note-kicker">Baguio December Weather</span>
+            <p>
+              Temperatures in Baguio City during December can be chilly. Please bring a formal wrap, shawl, or structured jacket for your comfort.
+            </p>
+          </article>
+
+          <article class="note-card">
+            <span class="note-kicker">Private Guest Lookup</span>
+            <p>
+              Enter your exact full name below to reveal your invitation details. Each invited guest may mark <strong>✓ Attend</strong> or <strong>✕ Decline</strong>.
+            </p>
+          </article>
+        </div>
+
+        <div class="rsvp-card-box text-reveal">
+          <span class="section-label rsvp-eyebrow">07 / Kindly Respond</span>
+          <h2 class="rsvp-heading">RSVP &amp; <em>Attendance</em></h2>
+          <p class="rsvp-deadline-text">
+            Kindly confirm on or before <strong>December 15, 2026</strong>. Enter your exact full name as written on your invitation to view your details.
+          </p>
+
+          <form id="rsvp-form" class="rsvp-form" autocomplete="off">
+            <!-- Step 1: Exact Full Name Lookup -->
+            <div class="field search-field-wrap">
+              <label for="guestSearchInput">Enter Your Exact Full Name</label>
+              <div class="search-input-row">
+                <input
+                  id="guestSearchInput"
+                  type="text"
+                  placeholder="Enter your full name"
+                  aria-label="Enter your exact full name to view your invitation"
+                />
+                <button type="button" id="clear-search-btn" class="clear-search-btn hidden" aria-label="Clear name">×</button>
+              </div>
+              <small class="search-helper-hint">
+                For your privacy, invitation details appear only after an exact full-name match.
+              </small>
+            </div>
+
+            <!-- Step 2: Matched Guest / Household Attendance Checklist -->
+            <div id="household-panel" class="household-panel hidden">
+              <div class="household-header">
+                <div>
+                  <span class="household-badge" id="household-seat-badge">Invited Party</span>
+                  <h3 id="household-title">Invited Guest(s)</h3>
+                </div>
+                <div class="live-tally-pill" id="live-tally-pill">Attending: 0</div>
+              </div>
+
+              <p class="household-instruction">
+                Tap <strong>✓ Attend</strong> or <strong>✕ Decline</strong> for each person listed below:
+              </p>
+
+              <div id="household-members-list" class="household-members-list"></div>
+
+              <div class="field" style="margin-top: 14px;">
+                <label for="dietaryNotes">Dietary Requirements or Message for the Couple (Optional)</label>
+                <input
+                  id="dietaryNotes"
+                  name="dietaryNotes"
+                  type="text"
+                  placeholder="e.g., No seafood, Vegetarian, or Best wishes!"
+                />
+              </div>
+
+              <button type="submit" id="rsvp-submit-btn" class="confirm-rsvp-btn">
+                SUBMIT RSVP ATTENDANCE
+              </button>
+            </div>
+
+            <p id="rsvp-status" class="rsvp-status" aria-live="polite"></p>
+          </form>
+
+          <p class="powered-by">Powered by ARC's Collection</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>C &amp; J · Carlos Kevin Sedeño &amp; Jamie Fae Flores • December 22, 2026 • Baguio City</p>
+      <a href="#couple">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Background Audio -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="assets/audio/wedding-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
